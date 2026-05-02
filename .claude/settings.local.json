@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); const candidates = ['Apple','Baby','Backpack','Banknote','Bath','Bike','Building2','Cable','Camera','ClipboardList','Codesandbox','Cross','Crown','Dog','Flower2','Footprints','Fuel','Globe','Guitar','Hammer','IceCream','Laptop','Leaf','Mic2','Mountain','Music','Paintbrush','Pill','Pizza','Scissors','Sofa','Star','Syringe','Ticket','Umbrella','Video','Watch','Wifi','Wine','Zap','Mic']; candidates.forEach\\(n => console.log\\(n, n in l ? 'OK' : 'MISSING'\\)\\);\")",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); console.log\\('Calculator', 'Calculator' in l ? 'OK' : 'MISSING'\\); console.log\\('Delete', 'Delete' in l ? 'OK' : 'MISSING'\\); console.log\\('CornerDownLeft','CornerDownLeft' in l ? 'OK' : 'MISSING'\\);\")",
+      "Bash(npm run *)",
+      "Bash(node -e \"console.log\\(require\\('./node_modules/react-day-picker/package.json'\\).version\\)\")",
+      "Bash(pnpm tsc *)",
+      "Bash(node -e \"const rdp = require\\('d:/Codes/Expense-tracker/node_modules/react-day-picker'\\); console.log\\(Object.keys\\(rdp\\)\\)\")",
+      "Bash(node -e \"const {getDefaultClassNames} = require\\('d:/Codes/Expense-tracker/node_modules/react-day-picker'\\); console.log\\(JSON.stringify\\(getDefaultClassNames\\(\\), null, 2\\)\\)\")",
+      "Bash(node -e \"console.log\\('2026-05-02'.startsWith\\(''\\)\\)\")",
+      "Bash(Get-ChildItem -Path \"d:\\\\Codes\\\\Expense-tracker\" -Recurse -Directory)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(Sort-Object)",
+      "Bash(rm -f src/context/dashboard-context.tsx)",
+      "Bash(rmdir src/context)",
+      "Bash(rm -f src/hooks/use-dashboard-data.ts src/hooks/use-dashboard-mutations.ts)",
+      "Bash(pnpm exec *)"
+    ]
+  }
+}
